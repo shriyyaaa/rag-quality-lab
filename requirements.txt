@@ -1,0 +1,6 @@
+pandas
+pyarrow
+numpy
+rank-bm25
+sentence-transformers
+tqdm

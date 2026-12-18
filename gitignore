@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+cache/
+index/
+data/squad_v2/
+*.zip
